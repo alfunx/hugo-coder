@@ -6,6 +6,19 @@
     color: $link-color-dark;
   }
 
+  #TableOfContents {
+    ul li::before {
+      color: $footer-fg-color-dark;
+    }
+    a {
+      color: $fg-color-dark;
+      &:focus,
+      &:hover {
+        color: $link-color-dark;
+      }
+    }
+  }
+
   h1,
   h2,
   h3,
@@ -81,6 +94,10 @@
   table tr td:last-child,
   table tr th:last-child {
     border-right: 0;
+  }
+
+  hr {
+    border: 1px solid $alt-bg-color-dark;
   }
 }
 

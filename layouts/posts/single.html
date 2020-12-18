@@ -31,15 +31,19 @@
         </div>
       </header>
 
-      {{ partial "toc.html" . }}
-
       <div class="post-content">
+        <hr>
+        {{ if .Params.toc }}
+          <h1 id="table-of-contents">Table of Contents</h1>
+          {{ .TableOfContents }}
+          <hr>
+        {{ end }}
         {{ if .Params.featuredImage }}
           <img src="{{ .Params.featuredImage | relURL }}" alt="Featured image"/>
+          <hr>
         {{ end }}
         {{ .Content }}
       </div>
-
 
       <footer>
         {{ partial "posts/series.html" . }}
