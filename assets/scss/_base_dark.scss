@@ -43,6 +43,10 @@
     color: $fg-color-dark;
   }
 
+  pre {
+    background-color: $alt-bg-color-dark;
+  }
+
   blockquote {
     border-left: 2px solid $alt-bg-color-dark;
   }
