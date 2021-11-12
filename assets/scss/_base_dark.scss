@@ -34,8 +34,8 @@
   }
 
   code {
-    background-color: $alt-bg-color-dark;
-    color: $fg-color-dark;
+    background-color: $code-bg-color-dark;
+    color: $code-fg-color-dark;
   }
 
   // fix color schemes which do not explicitly set fg-color
@@ -46,7 +46,8 @@
   }
 
   pre {
-    background-color: $alt-bg-color-dark;
+    background-color: $code-bg-color-dark;
+    color: $code-fg-color-dark;
   }
 
   blockquote {

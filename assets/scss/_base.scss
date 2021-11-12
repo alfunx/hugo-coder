@@ -157,7 +157,8 @@ pre {
   line-height: 2.2rem;
   overflow-x: auto;
   margin: 0;
-  background-color: $alt-bg-color;
+  background-color: $code-bg-color;
+  color: $code-fg-color;
 
   code {
     display: inline-block;
@@ -170,8 +171,8 @@ code {
   font-size: 80%;
   vertical-align: top;
   font-weight: 400;
-  background-color: $alt-bg-color;
-  color: $fg-color;
+  background-color: $code-bg-color;
+  color: $code-fg-color;
   border-radius: 0.6rem;
   padding: 0.3rem 0.6rem;
   width: 100%;
