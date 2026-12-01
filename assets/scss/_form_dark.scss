@@ -59,11 +59,11 @@
 }
 
 body.colorscheme-dark {
-  @include form_dark()
+  @include form_dark();
 }
 
 body.colorscheme-auto {
   @media (prefers-color-scheme: dark) {
-    @include form_dark()
+    @include form_dark();
   }
 }

@@ -29,11 +29,11 @@
 }
 
 body.colorscheme-dark {
-  @include infobox_dark()
+  @include infobox_dark();
 }
 
 body.colorscheme-auto {
   @media (prefers-color-scheme: dark) {
-    @include infobox_dark()
+    @include infobox_dark();
   }
 }

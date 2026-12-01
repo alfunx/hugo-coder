@@ -10,7 +10,7 @@
 }
 
 body.colorscheme-dark {
-  @include scrollbar_dark()
+  @include scrollbar_dark();
 
   textarea,
   input,
@@ -21,17 +21,17 @@ body.colorscheme-dark {
   .highlight > table,
   .highlight > div,
   .highlight > pre {
-    @include scrollbar_dark()
+    @include scrollbar_dark();
   }
 
   & {
-    @include scrollbar_dark()
+    @include scrollbar_dark();
   }
 }
 
 body.colorscheme-auto {
   @media (prefers-color-scheme: dark) {
-    @include scrollbar_dark()
+    @include scrollbar_dark();
 
     textarea,
     input,
@@ -42,11 +42,11 @@ body.colorscheme-auto {
     .highlight > table,
     .highlight > div,
     .highlight > pre {
-      @include scrollbar_dark()
+      @include scrollbar_dark();
     }
   }
 
   & {
-    @include scrollbar_dark()
+    @include scrollbar_dark();
   }
 }

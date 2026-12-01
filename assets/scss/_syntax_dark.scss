@@ -55,11 +55,11 @@
 }
 
 body.colorscheme-dark {
-  @include syntax_dark()
+  @include syntax_dark();
 }
 
 body.colorscheme-auto {
   @media (prefers-color-scheme: dark) {
-    @include syntax_dark()
+    @include syntax_dark();
   }
 }
